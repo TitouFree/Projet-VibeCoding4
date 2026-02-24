@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Todo List – IA Vibe</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style/style.css" />
+  </head>
+
+  <body>
+    <div class="app">
+      <header class="app-header">
+        <h1>Ma liste de tâches</h1>
+        <p>Ajoute, coche, supprime. Tes tâches restent même après un rafraîchissement.</p>
+      </header>
+
+      <section class="todo-input">
+        <input
+          type="text"
+          id="new-task-input"
+          placeholder="Ajouter une nouvelle tâche..."
+        />
+        <button id="add-task-btn">Ajouter</button>
+      </section>
+
+      <section class="todo-list">
+        <ul id="tasks"></ul>
+      </section>
+    </div>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>
